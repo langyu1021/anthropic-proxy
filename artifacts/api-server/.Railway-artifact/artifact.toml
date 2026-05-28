@@ -1,0 +1,11 @@
+[artifact]
+type = "service"
+name = "api-server"
+description = "Express 5 API Server with Anthropic proxy"
+
+[paths]
+paths = ["/api"]
+
+[build]
+buildCommand = "pnpm install && pnpm build"
+startCommand = "pnpm start"

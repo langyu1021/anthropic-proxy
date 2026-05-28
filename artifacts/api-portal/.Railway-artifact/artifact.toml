@@ -1,0 +1,11 @@
+[artifact]
+type = "service"
+name = "api-portal"
+description = "API Status Portal"
+
+[paths]
+paths = ["/"]
+
+[build]
+buildCommand = "pnpm install && pnpm build"
+startCommand = "pnpm start"
